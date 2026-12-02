@@ -4,3 +4,5 @@ Vilniaus "Veiksmo" gimnazijos I klasės informatikos pamokos medžiaga ir užduo
 [Tekstinis duomenu srautas](https://teksto-laboratorija.finefox131.chatgpt.site)
 
 [Системы счисления](https://gamma.app/docs/9-Skaiciavimo-sistemos-01o5m9rlu2zy51n)
+
+[Языки программирования высокого и низкого уровня](https://gamma.app/docs/9-23--ly0h20qp8m8m98d)
