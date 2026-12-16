@@ -10,3 +10,5 @@ Vilniaus "Veiksmo" gimnazijos I klasės informatikos pamokos medžiaga ir užduo
 [Языки программирования высокого и низкого уровня](https://gamma.app/docs/9-23--ly0h20qp8m8m98d)
 
 [Выбор алгоритма: целые и действительные числа](https://gamma.app/docs/09-26-RU-sveikieji-ir-realieji-skaiciai-tlt2erov53qlja0)
+
+👉 [Выбор алгоритмов: условные операторы (Python)](https://gamma.app/docs/9-27-Sakojimo-sakinys-1u0ye8pw1kar4n0)
